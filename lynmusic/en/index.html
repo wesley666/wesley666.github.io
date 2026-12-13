@@ -1,0 +1,997 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/myAvatar.png">
+  <link rel="icon" href="/img/myAvatar.png">
+  
+    <link rel="canonical" href="https://iwesley.top/lynmusic/en/"/>
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Wesley">
+  <meta name="keywords" content="LynMusic, cross-platform music player, local music player, NAS music player">
+  
+    <meta name="description" content="Play local and NAS music with LynMusic. Stream from Plex, Jellyfin, or Navidrome on Apple devices. Get it free on the App Store or choose an open-source edition.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LynMusic - Cross-Platform Local &amp; NAS Music Player">
+<meta property="og:url" content="https://iwesley.top/lynmusic/en/">
+<meta property="og:site_name" content="Wesley&#39;s Blog">
+<meta property="og:description" content="Play local and NAS music with LynMusic. Stream from Plex, Jellyfin, or Navidrome on Apple devices. Get it free on the App Store or choose an open-source edition.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg">
+<meta property="article:published_time" content="2026-12-13T15:52:00.560Z">
+<meta property="article:modified_time" content="2026-12-13T15:52:00.560Z">
+<meta property="article:author" content="Wesley">
+<meta property="article:tag" content="LynMusic">
+<meta property="article:tag" content="iPhone">
+<meta property="article:tag" content="iPad">
+<meta property="article:tag" content="Mac">
+<meta property="article:tag" content="Apple TV">
+<meta property="article:tag" content="Android">
+<meta property="article:tag" content="Android TV">
+<meta property="article:tag" content="Android Automotive">
+<meta property="article:tag" content="Windows">
+<meta property="article:tag" content="Linux">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg">
+  
+  
+  
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="zh-Hans" href="https://iwesley.top/lynmusic/">
+<link rel="alternate" hreflang="en" href="https://iwesley.top/lynmusic/en/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"LynMusic","applicationCategory":"MultimediaApplication","url":"https://iwesley.top/lynmusic/en/","image":"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg","@id":"https://iwesley.top/lynmusic/#apple","operatingSystem":["iOS","iPadOS","macOS","tvOS"],"downloadUrl":"https://apps.apple.com/us/app/lynmusic/id6797922509","description":"Native music player for iPhone, iPad, Mac and Apple TV. Free to download with optional one-time Premium purchases.","featureList":["NAS and music server playback","Synced lyrics","CarPlay on iPhone"]},{"@type":"SoftwareApplication","name":"LynMusic","applicationCategory":"MultimediaApplication","url":"https://iwesley.top/lynmusic/en/","image":"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg","@id":"https://iwesley.top/lynmusic/#open-source","operatingSystem":["Android","Android TV","Android Automotive","Windows","Linux","macOS"],"downloadUrl":"https://github.com/wesley666/LynMusic/releases/latest","license":"https://www.gnu.org/licenses/gpl-3.0.html","description":"Free, open-source music player for Android devices and desktop computers. No paid membership required.","featureList":["Local music playback","SMB shares","Navidrome libraries"]}]}</script>
+  
+  <title>LynMusic - Cross-Platform Local &amp; NAS Music Player</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/font.css">
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_4814891_uhrho08g34.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"iwesley.top","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":false,"baidu":null,"google":{"measurement_id":"G-7J4349MJJN"},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":"nU3rn8pNIjhhvbP7up8LFmJJ-MdYXbMMI","app_key":"Ci9VrgOcbts1HQqhQg6jpT4b","server_url":"https://leancloud.iwesley.top","path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+  
+
+  
+    <!-- Google tag (gtag.js) -->
+    <script async>
+      if (!Fluid.ctx.dnt) {
+        Fluid.utils.createScript("https://www.googletagmanager.com/gtag/js?id=G-7J4349MJJN", function() {
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            dataLayer.push(arguments);
+          }
+          gtag('js', new Date());
+          gtag('config', 'G-7J4349MJJN');
+        });
+      }
+    </script>
+  
+
+  
+
+  
+
+  
+    
+  
+
+  
+
+
+
+
+  
+<!-- hexo injector head_end start --><script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js?id=K3KAzgc5PGaepl3q&ck=K3KAzgc5PGaepl3q"></script><script defer src="https://events.vercount.one/js"></script><!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="Wesley's Blog" type="application/atom+xml">
+</head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 24vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>锋风Fengfeng</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>Home</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/artitalk/" target="_self">
+                <i class="iconfont icon-notebook"></i>
+                <span>说说</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>Archives</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>Categories</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>Tags</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>About</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/lynmusic/en/" target="_self">
+                <i class="iconfont icon-music"></i>
+                <span>LynMusic</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>Links</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>Home</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/artitalk/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-notebook"></i>
+                  <span>说说</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>Archives</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>Categories</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>Tags</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>About</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/lynmusic/en/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-music"></i>
+                  <span>LynMusic</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/links/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-link-fill"></i>
+                  <span>Links</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>Search</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="Light"
+               data-label-dark="Dark">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">Dark</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/bg.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.5)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="Your music library"></span>
+          
+        </div>
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          >
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
+
+<article class="page-content">
+  <style>
+.lynmusic h1 { margin-top: 1rem; font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.35; text-wrap: balance; }
+.lynmusic nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .95rem; }
+.lynmusic nav a { white-space: nowrap; }
+.lynmusic nav a:last-child { margin-left: auto; }
+@media (max-width: 42rem) {
+  .lynmusic nav { gap: .25rem .75rem; font-size: .875rem; line-height: 1.75; }
+}
+.lynmusic a.lm-store { display: inline-block; background: #b71e32; color: white; font-weight: 600; border-radius: .75rem; padding: .75rem 1.15rem; text-align: center; }
+.lynmusic a.lm-store:hover { background: #94172a; color: white; }
+.lynmusic .lm-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3%; max-width: 42rem; margin: 2rem auto; }
+.lynmusic .lm-screens img { width: 100%; height: auto; border-radius: 9% / 4%; box-shadow: 0 4px 16px #0002; }
+.lynmusic .lm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem 2rem; }
+.lynmusic .lm-grid h3 { margin: 0 0 .5rem; }
+.lynmusic .lm-grid h3::before { display: none; }
+.lynmusic .lm-grid h3, .lynmusic [id^="lm-"] { scroll-margin-top: 5rem; }
+.lynmusic #lm-compatibility table { display: table; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+.lynmusic #lm-compatibility :is(th, td) { padding: .5rem; text-align: center; }
+.lynmusic #lm-compatibility :is(th, td):first-child { width: 36%; text-align: left; }
+.lynmusic #lm-downloads table { display: table; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+.lynmusic #lm-downloads th:first-child { width: 42%; }
+.lynmusic #lm-downloads :is(th, td) { padding: .65rem; text-align: left; }
+.lynmusic #lm-downloads .lm-store { padding: .5rem .85rem; }
+</style>
+
+<div class="markdown-body lynmusic" lang="en">
+
+<nav aria-label="LynMusic navigation">
+  <a href="#lm-sources">Sources</a>
+  <a href="#lm-compatibility">Compare</a>
+  <a href="#lm-devices">Apple Devices</a>
+  <a href="#lm-audio">Audio</a>
+  <a href="#lm-faq">FAQ</a>
+  <a href="#lm-downloads">Downloads</a>
+  <a href="/lynmusic/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+</nav>
+
+<h1 id="LynMusic-—-All-Your-Music-Across-Your-Devices"><a href="#LynMusic-—-All-Your-Music-Across-Your-Devices" class="headerlink" title="LynMusic — All Your Music, Across Your Devices"></a>LynMusic — All Your Music, Across Your Devices</h1><p>LynMusic is a cross-platform music player for local files, NAS libraries, and self-hosted music servers. Open shared folders over SMB or WebDAV, or connect to FN Music, Emby, Navidrome, or Subsonic. The native Apple app also supports Jellyfin and Plex.</p>
+<p>Get the <strong>native App Store version</strong> for <strong>iPhone, iPad, Mac, and Apple TV</strong>, with CarPlay on iPhone. The free, open-source edition runs on Android phones and tablets, Android TV, Android Automotive, Windows, Linux, and macOS.</p>
+<p><a class="lm-store" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/lynmusic/id6797922509">Download on the App Store</a></p>
+<p>The native Apple apps are free to download, with optional one-time Premium purchases. <a href="#lm-downloads">See all downloads</a></p>
+<div class="lm-screens">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/d2/7e/4cd27eed-f86a-b757-5a31-2fa7ed87740a/Screenshot_iPhone_18_Pro_Max_2026-11-24_at_20.30.32.png/320x480bb.jpg" data-lazyload="false" loading="eager" decoding="async" width="221" height="480" alt="LynMusic library and song list on iPhone">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/2d/51/8b2d51a2-ee80-742b-2362-67e7fb41a2c1/Screenshot_iPhone_18_Pro_Max_2026-10-18_at_22.47.32.png/320x480bb.jpg" data-lazyload="false" loading="lazy" decoding="async" width="221" height="480" alt="Album artwork and playback controls on iPhone">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/b0/a3/c0b0a3f9-5fa8-100a-d2b8-b585a3e6a5b6/Screenshot_iPhone_18_Pro_Max_2026-10-18_at_22.52.24.png/320x480bb.jpg" data-lazyload="false" loading="lazy" decoding="async" width="221" height="480" alt="Synced lyrics with font size, color, and timing controls">
+</div>
+
+<section id="lm-sources">
+
+<h2 id="Play-music-from-local-files-a-NAS-or-a-music-server"><a href="#Play-music-from-local-files-a-NAS-or-a-music-server" class="headerlink" title="Play music from local files, a NAS, or a music server"></a>Play music from local files, a NAS, or a music server</h2><p>Keep your studio albums on your computer and your live recordings on your NAS. Add both folders to LynMusic to browse them in one player. On iPhone, iPad, and Mac, filter your favorites by source or show only the tracks you’ve downloaded for offline listening.</p>
+<div class="lm-grid">
+<section>
+
+<h3 id="Local-music-and-Wi-Fi-transfers"><a href="#Local-music-and-Wi-Fi-transfers" class="headerlink" title="Local music and Wi-Fi transfers"></a>Local music and Wi-Fi transfers</h3><p>Choose a folder on your iPhone, iPad, or Mac to browse your collection by song, album, or artist. To send albums from a computer to an iPhone or iPad, connect both devices to the same local network. Start Wi-Fi transfer in LynMusic and open the address it displays in your computer’s browser.</p>
+</section>
+<section>
+
+<h3 id="Play-music-from-SMB-shares-on-a-NAS"><a href="#Play-music-from-SMB-shares-on-a-NAS" class="headerlink" title="Play music from SMB shares on a NAS"></a>Play music from SMB shares on a NAS</h3><p>Already sharing a music folder from your NAS, Windows PC, or Mac? Select SMB, enter the host address and credentials, and choose the folders to scan. You can play files directly from the share without setting up a separate music server.</p>
+</section>
+<section>
+
+<h3 id="Stream-music-over-WebDAV-on-iPhone"><a href="#Stream-music-over-WebDAV-on-iPhone" class="headerlink" title="Stream music over WebDAV on iPhone"></a>Stream music over WebDAV on iPhone</h3><p>Enter the WebDAV address and sign in to your storage service. Choose just the directories you want to hear. For example, you can scan a folder of concert recordings and leave the rest of your archive untouched.</p>
+</section>
+<section>
+
+<h3 id="FN-Music-client-for-fnOS"><a href="#FN-Music-client-for-fnOS" class="headerlink" title="FN Music client for fnOS"></a>FN Music client for fnOS</h3><p>Connect to the music library you’ve built in fnOS. Enter your server address directly, or use your FN ID if you’ve already set up FN Connect.</p>
+</section>
+<section>
+
+<h3 id="Emby-music-client"><a href="#Emby-music-client" class="headerlink" title="Emby music client"></a>Emby music client</h3><p>If you keep albums and movies on the same Emby server, sign in to browse the music library by artist or album. Pick a few tracks to add to your queue.</p>
+</section>
+<section>
+
+<h3 id="Play-Jellyfin-music-on-Apple-TV"><a href="#Play-Jellyfin-music-on-Apple-TV" class="headerlink" title="Play Jellyfin music on Apple TV"></a>Play Jellyfin music on Apple TV</h3><p>Connect to Jellyfin 10.10 or later to browse music on your server. For a living room listening session, add the same server on Apple TV and choose an album with the remote.</p>
+</section>
+<section>
+
+<h3 id="Plex-music-client-for-Apple-devices"><a href="#Plex-music-client-for-Apple-devices" class="headerlink" title="Plex music client for Apple devices"></a>Plex music client for Apple devices</h3><p>Sign in to Plex and choose a music library on your Plex Media Server to browse artists and albums in LynMusic. On Apple TV, scan the QR code on your TV with your phone to sign in.</p>
+</section>
+<section>
+
+<h3 id="Navidrome-client-for-large-libraries"><a href="#Navidrome-client-for-large-libraries" class="headerlink" title="Navidrome client for large libraries"></a>Navidrome client for large libraries</h3><p>Build a local index of the tracks on your Navidrome server, or use online mode for a large collection. Online mode loads lists as you browse, so you can start exploring without waiting for a full scan.</p>
+</section>
+<section>
+
+<h3 id="Subsonic-compatible-music-player"><a href="#Subsonic-compatible-music-player" class="headerlink" title="Subsonic-compatible music player"></a>Subsonic-compatible music player</h3><p>Choose Subsonic for Airsonic, Gonic, or another server that supports the Subsonic API. Sign in with a username and password or use an API key if your server supports it.</p>
+</section>
+</div>
+
+<section id="lm-compatibility">
+
+<h3 id="Which-music-sources-does-each-edition-of-LynMusic-support"><a href="#Which-music-sources-does-each-edition-of-LynMusic-support" class="headerlink" title="Which music sources does each edition of LynMusic support?"></a>Which music sources does each edition of LynMusic support?</h3><table>
+<thead>
+<tr>
+<th>Music source</th>
+<th>Native Apple app</th>
+<th>Free, open-source app</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Local folders</td>
+<td>iPhone, iPad, Mac</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>SMB (Samba)</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>WebDAV</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>FN Music (fnOS)</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Emby</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Navidrome</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Subsonic</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Jellyfin</td>
+<td>10.10 or later</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Plex</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</tbody></table>
+<p>On Apple TV, play music from a network share or music server.</p>
+</section>
+</section>
+
+<section id="lm-devices">
+
+<h2 id="Listening-on-your-Apple-devices"><a href="#Listening-on-your-Apple-devices" class="headerlink" title="Listening on your Apple devices"></a>Listening on your Apple devices</h2><div class="lm-grid">
+<section>
+
+<h3 id="iPhone-and-CarPlay"><a href="#iPhone-and-CarPlay" class="headerlink" title="iPhone and CarPlay"></a>iPhone and CarPlay</h3><p>Stream in original quality at home and choose a different quality setting for cellular data. Download albums before you lose reception. In CarPlay, browse by artist, album, or source, or go straight to your downloads.</p>
+</section>
+<section>
+
+<h3 id="iPad"><a href="#iPad" class="headerlink" title="iPad"></a>iPad</h3><p>Browse album covers on a larger screen. Open a multi-disc release to see tracks grouped by disc, along with audio quality badges. Select several songs to add them to a playlist or download them together.</p>
+</section>
+<section>
+
+<h3 id="Desktop-lyrics-and-menu-bar-controls-on-Mac"><a href="#Desktop-lyrics-and-menu-bar-controls-on-Mac" class="headerlink" title="Desktop lyrics and menu bar controls on Mac"></a>Desktop lyrics and menu bar controls on Mac</h3><p>Keep lyrics floating on your desktop and pause or skip tracks from the menu bar. When an album has the wrong title or missing artwork, edit the tags and cover on your local files.</p>
+</section>
+<section>
+
+<h3 id="Apple-TV-as-a-NAS-music-player"><a href="#Apple-TV-as-a-NAS-music-player" class="headerlink" title="Apple TV as a NAS music player"></a>Apple TV as a NAS music player</h3><p>Use the remote to browse albums on your NAS or music server. Enjoy full-screen artwork and lyrics, or move LynMusic to the top row of your Home Screen to see recommendations in Top Shelf.</p>
+</section>
+</div>
+</section>
+
+<section id="lm-audio">
+
+<h2 id="Listen-to-lossless-music-on-your-Apple-devices"><a href="#Listen-to-lossless-music-on-your-Apple-devices" class="headerlink" title="Listen to lossless music on your Apple devices"></a>Listen to lossless music on your Apple devices</h2><h3 id="FLAC-ALAC-and-CUE-sheets"><a href="#FLAC-ALAC-and-CUE-sheets" class="headerlink" title="FLAC, ALAC, and CUE sheets"></a>FLAC, ALAC, and CUE sheets</h3><p>LynMusic plays lossless audio formats including FLAC and ALAC. If an entire album is stored as one audio file, keep its CUE sheet in the same folder. Scan the local folder, SMB share, or WebDAV directory to browse and play individual tracks.</p>
+<h3 id="Original-quality-and-server-transcoding"><a href="#Original-quality-and-server-transcoding" class="headerlink" title="Original quality and server transcoding"></a>Original quality and server transcoding</h3><p>Choose original quality for lossless albums at home. On iPhone and iPad, you can set a lower bitrate for cellular playback. If your music server supports transcoding, you can stream the same album using less mobile data.</p>
+<h3 id="AirPlay-sleep-timer-and-Lock-Screen-lyrics"><a href="#AirPlay-sleep-timer-and-Lock-Screen-lyrics" class="headerlink" title="AirPlay, sleep timer, and Lock Screen lyrics"></a>AirPlay, sleep timer, and Lock Screen lyrics</h3><p>Stream music from your iPhone, iPad, or Mac to a compatible speaker with AirPlay. At bedtime, set the sleep timer to stop playback automatically. With <strong>Premium</strong>, you can also follow the current lyric line on the Lock Screen of your iPhone or iPad.</p>
+<h3 id="Gapless-playback-and-equalizer"><a href="#Gapless-playback-and-equalizer" class="headerlink" title="Gapless playback and equalizer"></a>Gapless playback and equalizer</h3><p>Turn on <strong>gapless playback with Premium</strong> to hear the applause carry over from one track to the next on a live album. Premium on iPhone, iPad, and Mac also includes an equalizer to adjust the bass and treble for your headphones or speakers.</p>
+</section>
+
+<section id="Go-back-to-a-favorite-line">
+
+<h2 id="Synced-lyrics-word-by-word-highlighting-and-lyric-cards"><a href="#Synced-lyrics-word-by-word-highlighting-and-lyric-cards" class="headerlink" title="Synced lyrics, word-by-word highlighting, and lyric cards"></a>Synced lyrics, word-by-word highlighting, and lyric cards</h2><p>LynMusic reads embedded lyrics and matching LRC files, and lets you search for lyrics online. Select a line to play that part again. When the lyrics include the right timing and text, you can follow word-by-word highlighting, translations, and romanization.</p>
+<p>With Premium on iPhone, iPad, and Mac, you can import your own fonts and share selected lines as a lyric card.</p>
+</section>
+
+<section id="lm-faq">
+
+<h2 id="Frequently-asked-questions"><a href="#Frequently-asked-questions" class="headerlink" title="Frequently asked questions"></a>Frequently asked questions</h2><h3 id="Do-I-need-a-NAS-or-a-music-server"><a href="#Do-I-need-a-NAS-or-a-music-server" class="headerlink" title="Do I need a NAS or a music server?"></a>Do I need a NAS or a music server?</h3><p>No. Start with local files on your iPhone, iPad, or Mac. On Apple TV, connect to a network share or music server. LynMusic plays music you own or have permission to access. It doesn’t include a streaming catalog.</p>
+<h3 id="Can-I-connect-to-multiple-music-servers-at-once"><a href="#Can-I-connect-to-multiple-music-servers-at-once" class="headerlink" title="Can I connect to multiple music servers at once?"></a>Can I connect to multiple music servers at once?</h3><p>Yes. For example, add both Navidrome and Plex to the native Apple app to play your Navidrome playlists and Plex albums in one place. Your music files can stay on their original servers.</p>
+<h3 id="Can-I-keep-my-NAS-library-when-switching-music-players"><a href="#Can-I-keep-my-NAS-library-when-switching-music-players" class="headerlink" title="Can I keep my NAS library when switching music players?"></a>Can I keep my NAS library when switching music players?</h3><p>Yes. Leave your files where they are. If your NAS shares folders over SMB or WebDAV, select the music folders in LynMusic and scan them. If a music server already manages your library, connect to that service directly and skip the folder scan.</p>
+<h3 id="Can-I-keep-my-playlists-and-favorites-from-Navidrome-Emby-or-Jellyfin"><a href="#Can-I-keep-my-playlists-and-favorites-from-Navidrome-Emby-or-Jellyfin" class="headerlink" title="Can I keep my playlists and favorites from Navidrome, Emby, or Jellyfin?"></a>Can I keep my playlists and favorites from Navidrome, Emby, or Jellyfin?</h3><p>Sign in to the same server account on each device. Playlists and favorites saved on the server can sync when the service and your account permissions allow it. Playlists stored only in your previous player won’t transfer automatically with your audio files. Download tracks separately on each device you plan to use offline.</p>
+<h3 id="Why-can-I-see-my-NAS-albums-but-not-play-them-offline"><a href="#Why-can-I-see-my-NAS-albums-but-not-play-them-offline" class="headerlink" title="Why can I see my NAS albums but not play them offline?"></a>Why can I see my NAS albums but not play them offline?</h3><p>A scan saves information such as track names, artists, and albums. Before you disconnect, download the audio to your iPhone, iPad, or Mac and check that the downloads have finished.</p>
+<h3 id="Is-LynMusic-free"><a href="#Is-LynMusic-free" class="headerlink" title="Is LynMusic free?"></a>Is LynMusic free?</h3><p>All versions are free to download.</p>
+<ul>
+<li><strong>The native Apple apps</strong> include free features on iPhone, iPad, Mac, and Apple TV. An optional one-time Premium purchase unlocks gapless playback, playback caching, and more player styles. Premium also includes an equalizer on iPhone, iPad, and Mac. Check the in-app purchase screen for prices and device coverage.</li>
+<li><strong>The free, open-source version</strong> runs on Android phones and tablets, Android TV, Android Automotive, Windows, Linux, and macOS. No paid membership is required. Visit <a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">GitHub</a> to download the app, browse the source code, or contribute. The project uses the GPL-3.0-or-later license.</li>
+</ul>
+<h3 id="Should-I-download-LynMusic-for-Mac-from-the-App-Store-or-GitHub"><a href="#Should-I-download-LynMusic-for-Mac-from-the-App-Store-or-GitHub" class="headerlink" title="Should I download LynMusic for Mac from the App Store or GitHub?"></a>Should I download LynMusic for Mac from the App Store or GitHub?</h3><p>Choose the <strong>native App Store app</strong> if you use Plex or Jellyfin, want floating desktop lyrics, or prefer to control playback from the menu bar. It’s free to download, with an optional one-time Premium purchase.</p>
+<p>Choose the <strong>GitHub version</strong> if you prefer a free, open-source desktop player. It uses VLC for playback and supports local files, SMB, WebDAV, and Navidrome, among other sources. It can’t connect directly to Plex or Jellyfin.</p>
+<h3 id="Does-LynMusic-require-a-subscription"><a href="#Does-LynMusic-require-a-subscription" class="headerlink" title="Does LynMusic require a subscription?"></a>Does LynMusic require a subscription?</h3><p>No. Premium for the native Apple app is a one-time purchase with no automatic renewal. The free, open-source edition requires no paid membership.</p>
+<h3 id="Can-I-try-LynMusic-Premium-for-free"><a href="#Can-I-try-LynMusic-Premium-for-free" class="headerlink" title="Can I try LynMusic Premium for free?"></a>Can I try LynMusic Premium for free?</h3><p>Yes. Each eligible Apple Account gets one 7-day trial across all Apple devices. The trial starts when you claim it, and you won’t be charged when it ends.</p>
+<h3 id="If-I-buy-Premium-on-iPhone-can-I-use-it-on-Mac-and-Apple-TV"><a href="#If-I-buy-Premium-on-iPhone-can-I-use-it-on-Mac-and-Apple-TV" class="headerlink" title="If I buy Premium on iPhone, can I use it on Mac and Apple TV?"></a>If I buy Premium on iPhone, can I use it on Mac and Apple TV?</h3><p>Yes, if you choose <strong>All-platform Lifetime</strong>. It covers iPhone, iPad, Mac, and Apple TV. <strong>iPhone &#x2F; iPad Lifetime</strong> covers only iPhone and iPad, and <strong>Mac Lifetime</strong> covers only Mac. Apple TV requires All-platform Lifetime.</p>
+<h3 id="Is-LynMusic-a-Plexamp-or-Finamp-alternative-for-iPhone-Mac-and-Apple-TV"><a href="#Is-LynMusic-a-Plexamp-or-Finamp-alternative-for-iPhone-Mac-and-Apple-TV" class="headerlink" title="Is LynMusic a Plexamp or Finamp alternative for iPhone, Mac, and Apple TV?"></a>Is LynMusic a Plexamp or Finamp alternative for iPhone, Mac, and Apple TV?</h3><p>If you use Plexamp for Plex or Finamp for Jellyfin, you can connect the native LynMusic app on iPhone, iPad, Mac, or Apple TV to your existing server. Your music files stay where they are. Jellyfin requires version 10.10 or later.</p>
+<p>You can also add albums from a NAS folder over SMB or WebDAV. On iPhone, iPad, and Mac, filter favorites by source and download tracks for offline listening. The open-source builds on GitHub don’t currently support Plex or Jellyfin.</p>
+<h3 id="Is-there-a-free-open-source-alternative-to-Stream-Music-or-Symfonium"><a href="#Is-there-a-free-open-source-alternative-to-Stream-Music-or-Symfonium" class="headerlink" title="Is there a free, open-source alternative to Stream Music or Symfonium?"></a>Is there a free, open-source alternative to Stream Music or Symfonium?</h3><p>If you listen to local files, NAS shares, or a Navidrome library on Android, try the free, open-source version of LynMusic. Symfonium offers a free trial followed by a one-time purchase. LynMusic for Android requires no purchase or membership.</p>
+<p>The <a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">GitHub project</a> also provides builds for Android TV, Android Automotive, Windows, Linux, and macOS. If you use Plex or Jellyfin, the Android app can’t connect to those services directly. You can still play the original files if your NAS shares them over SMB.</p>
+</section>
+
+<section id="lm-downloads">
+
+<h2 id="Download-LynMusic-for-your-device"><a href="#Download-LynMusic-for-your-device" class="headerlink" title="Download LynMusic for your device"></a>Download LynMusic for your device</h2><table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Download and build</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>iPhone, iPad, Mac (native), Apple TV</td>
+<td><a class="lm-store" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/lynmusic/id6797922509">App Store</a></td>
+</tr>
+<tr>
+<td>Android phones and tablets</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Mobile APK</a> — choose the universal build without TV or Car in the name</td>
+</tr>
+<tr>
+<td>Android TV</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">TV APK</a> — look for LynMusic-TV</td>
+</tr>
+<tr>
+<td>Android Automotive</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Car APK</a> — look for LynMusic-Car</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Windows installer</a> (MSI)</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Debian package</a> (amd64.deb)</td>
+</tr>
+<tr>
+<td>macOS (cross-platform build)</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">DMG or PKG</a> — arm64 for Apple silicon, x64 for Intel</td>
+</tr>
+</tbody></table>
+<p>On GitHub, expand <strong>Assets</strong> to choose your installer. For floating lyrics and menu bar controls on Mac, choose the native App Store version. Desktop builds from GitHub use VLC for playback.</p>
+<p>If the App Store link opens the Today tab, search for <strong>LynMusic</strong> in your local App Store. The app ID is <strong>6797922509</strong>.</p>
+</section>
+
+<p><a href="/lynmusic/en/privacy.html">Apple app privacy policy</a> · <a href="/lynmusic/en/user-agreement.html">Apple app user agreement</a> · <a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">GitHub project</a></p>
+</div>
+
+
+  
+  
+  
+    <article id="comments" lazyload>
+      
+    <div id="giscus" class="giscus"></div>
+    <script type="text/javascript">
+      Fluid.utils.loadComments('#giscus', function() {
+        var options = {"repo":"wesley666/comment_giscus","repo-id":"R_kgDOHmTI8A","category":"General","category-id":"DIC_kwDOHmTI8M4CQAws","theme-light":"light","theme-dark":"dark","mapping":"pathname","reactions-enabled":1,"emit-metadata":0,"input-position":"top","lang":"zh-CN"};
+        var attributes = {};
+        for (let option in options) {
+          if (!option.startsWith('theme-')) {
+            var key = option.startsWith('data-') ? option : 'data-' + option;
+            attributes[key] = options[option];
+          }
+        }
+        var light = 'light';
+        var dark = 'dark';
+        window.GiscusThemeLight = light;
+        window.GiscusThemeDark = dark;
+        attributes['data-theme'] = document.documentElement.getAttribute('data-user-color-scheme') === 'dark' ? dark : light;
+        for (let attribute in attributes) {
+          var value = attributes[attribute];
+          if (value === undefined || value === null || value === '') {
+            delete attributes[attribute];
+          }
+        }
+        var s = document.createElement('script');
+        s.setAttribute('src', 'https://giscus.app/client.js');
+        s.setAttribute('crossorigin', 'anonymous');
+        for (let attribute in attributes) {
+          s.setAttribute(attribute, attributes[attribute]);
+        }
+        var ss = document.getElementsByTagName('script');
+        var e = ss.length > 0 ? ss[ss.length - 1] : document.head || document.documentElement;
+        e.parentNode.insertBefore(s, e.nextSibling);
+      });
+    </script>
+    <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+</article>
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">Search</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">Keyword</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> <i class="iconfont icon-rss"></i> <a href="https://iwesley.top/atom.xml" target="_blank" rel="nofollow noopener"><span>RSS</span></a> <div style="font-size: 0.85rem"> <span id="timeDate">载入天数...</span> <span id="times">载入时分秒...</span> <script src="/js/duration.js"></script> </div> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="leancloud-site-pv-container" style="display: none">
+        Views: 
+        <span id="leancloud-site-pv"></span>
+        
+      </span>
+    
+    
+      <span id="leancloud-site-uv-container" style="display: none">
+        Visitors: 
+        <span id="leancloud-site-uv"></span>
+        
+      </span>
+    
+    
+
+  
+
+</div>
+
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script defer src="/js/leancloud.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+  
+<script src="/js/stars.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">Blog works best with JavaScript enabled</div>
+  </noscript>
+</body>
+</html>

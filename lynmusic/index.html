@@ -19,26 +19,40 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="Wesley">
-  <meta name="keywords" content="Android">
+  <meta name="keywords" content="LynMusic, 跨平台音乐播放器, 本地音乐播放器, NAS 音乐播放器">
   
-    <meta name="description" content="LynMusic 帮你把散落在本地磁盘、NAS 和 Navidrome 上的音乐整理到一个曲库。 下载 App Store · iPhone、iPad、Mac GitHub Releases · 安装包和更新日志  查看源码和使用说明 隐私政策">
+    <meta name="description" content="用 LynMusic 播放本地和 NAS 音乐，连接飞牛音乐、Emby 或 Navidrome。Apple 原生版还支持 Plex 和 Jellyfin，可听无损音乐、下载歌曲离线播放。在 App Store 免费下载，另有免费开源版。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="LynMusic">
-<meta property="og:url" content="https://iwesley.top/lynmusic/index.html">
+<meta property="og:title" content="LynMusic - 跨平台本地与 NAS 音乐播放器">
+<meta property="og:url" content="https://iwesley.top/lynmusic/">
 <meta property="og:site_name" content="Wesley&#39;s Blog">
-<meta property="og:description" content="LynMusic 帮你把散落在本地磁盘、NAS 和 Navidrome 上的音乐整理到一个曲库。 下载 App Store · iPhone、iPad、Mac GitHub Releases · 安装包和更新日志  查看源码和使用说明 隐私政策">
+<meta property="og:description" content="用 LynMusic 播放本地和 NAS 音乐，连接飞牛音乐、Emby 或 Navidrome。Apple 原生版还支持 Plex 和 Jellyfin，可听无损音乐、下载歌曲离线播放。在 App Store 免费下载，另有免费开源版。">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2026-11-08T07:41:07.966Z">
-<meta property="article:modified_time" content="2026-11-08T07:41:07.966Z">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg">
+<meta property="article:published_time" content="2026-12-13T15:51:51.709Z">
+<meta property="article:modified_time" content="2026-12-13T15:51:51.709Z">
 <meta property="article:author" content="Wesley">
+<meta property="article:tag" content="LynMusic">
+<meta property="article:tag" content="iPhone">
+<meta property="article:tag" content="iPad">
+<meta property="article:tag" content="Mac">
+<meta property="article:tag" content="Apple TV">
 <meta property="article:tag" content="Android">
+<meta property="article:tag" content="Android TV">
+<meta property="article:tag" content="Android Automotive">
+<meta property="article:tag" content="Windows">
+<meta property="article:tag" content="Linux">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg">
   
   
   
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="zh-Hans" href="https://iwesley.top/lynmusic/">
+<link rel="alternate" hreflang="en" href="https://iwesley.top/lynmusic/en/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"LynMusic","applicationCategory":"MultimediaApplication","url":"https://iwesley.top/lynmusic/","image":"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg","@id":"https://iwesley.top/lynmusic/#apple","operatingSystem":["iOS","iPadOS","macOS","tvOS"],"downloadUrl":"https://apps.apple.com/cn/app/lynmusic/id6797922509","description":"适用于 iPhone、iPad、Mac 和 Apple TV 的原生音乐播放器，可免费下载，Premium 可一次性购买。","featureList":["NAS 和音乐服务器播放","同步歌词","iPhone 支持 CarPlay"]},{"@type":"SoftwareApplication","name":"LynMusic","applicationCategory":"MultimediaApplication","url":"https://iwesley.top/lynmusic/","image":"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3c/66/533c66db-6e48-c184-46a2-1a9b57250276/Placeholder.mill/1200x630wa.jpg","@id":"https://iwesley.top/lynmusic/#open-source","operatingSystem":["Android","Android TV","Android Automotive","Windows","Linux","macOS"],"downloadUrl":"https://github.com/wesley666/LynMusic/releases/latest","license":"https://www.gnu.org/licenses/gpl-3.0.html","description":"适用于 Android 设备和桌面电脑的免费开源音乐播放器，无需购买会员。","featureList":["本地音乐播放","SMB 共享目录","Navidrome 曲库"]}]}</script>
   
-  <title>LynMusic - Wesley&#39;s Blog</title>
+  <title>LynMusic - 跨平台本地与 NAS 音乐播放器</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -134,7 +148,7 @@
   <header>
     
 
-<div class="header-inner" style="height: 60vh;">
+<div class="header-inner" style="height: 24vh;">
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
@@ -417,11 +431,11 @@
 <div id="banner" class="banner" parallax=true
      style="background: url('/img/bg.jpg') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
-    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.5)">
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="跨平台本地音乐播放器"></span>
+            <span id="subtitle" data-typed-text="你的私人音乐库"></span>
           
         </div>
 
@@ -451,15 +465,258 @@
                 
 
 <article class="page-content">
-  <div class="markdown-body">
+  <style>
+.lynmusic h1 { margin-top: 1rem; font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.35; text-wrap: balance; }
+.lynmusic nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .95rem; }
+.lynmusic nav a { white-space: nowrap; }
+.lynmusic nav a:last-child { margin-left: auto; }
+@media (max-width: 42rem) {
+  .lynmusic nav { gap: .25rem .75rem; font-size: .875rem; line-height: 1.75; }
+}
+.lynmusic a.lm-store { display: inline-block; background: #b71e32; color: white; font-weight: 600; border-radius: .75rem; padding: .75rem 1.15rem; text-align: center; }
+.lynmusic a.lm-store:hover { background: #94172a; color: white; }
+.lynmusic .lm-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3%; max-width: 42rem; margin: 2rem auto; }
+.lynmusic .lm-screens img { width: 100%; height: auto; border-radius: 9% / 4%; box-shadow: 0 4px 16px #0002; }
+.lynmusic .lm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem 2rem; }
+.lynmusic .lm-grid h3 { margin: 0 0 .5rem; }
+.lynmusic .lm-grid h3::before { display: none; }
+.lynmusic .lm-grid h3, .lynmusic [id^="lm-"] { scroll-margin-top: 5rem; }
+.lynmusic #lm-compatibility table { display: table; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+.lynmusic #lm-compatibility :is(th, td) { padding: .5rem; text-align: center; }
+.lynmusic #lm-compatibility :is(th, td):first-child { width: 36%; text-align: left; }
+.lynmusic #lm-downloads table { display: table; width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+.lynmusic #lm-downloads th:first-child { width: 42%; }
+.lynmusic #lm-downloads :is(th, td) { padding: .65rem; text-align: left; }
+.lynmusic #lm-downloads .lm-store { padding: .5rem .85rem; }
+</style>
 
-<p>LynMusic 帮你把散落在本地磁盘、NAS 和 Navidrome 上的音乐整理到一个曲库。</p>
-<h2 id="下载"><a href="#下载" class="headerlink" title="下载"></a>下载</h2><ul>
-<li><a target="_blank" rel="noopener" href="https://apps.apple.com/cn/app/lynmusic/id6797922509">App Store · iPhone、iPad、Mac</a></li>
-<li><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases">GitHub Releases · 安装包和更新日志</a></li>
+<div class="markdown-body lynmusic" lang="zh-CN">
+
+<nav aria-label="LynMusic 页面导航">
+  <a href="#lm-sources">音乐来源</a>
+  <a href="#lm-compatibility">版本对比</a>
+  <a href="#lm-devices">Apple 设备</a>
+  <a href="#lm-audio">音质与播放</a>
+  <a href="#lm-faq">常见问题</a>
+  <a href="#lm-downloads">下载</a>
+  <a href="/lynmusic/en/" lang="en" hreflang="en">English</a>
+</nav>
+
+<h1 id="LynMusic，一个播放器，连接你的所有音乐"><a href="#LynMusic，一个播放器，连接你的所有音乐" class="headerlink" title="LynMusic，一个播放器，连接你的所有音乐"></a>LynMusic，一个播放器，连接你的所有音乐</h1><p>LynMusic 是一款跨平台音乐播放器。你可以播放本地专辑，通过 SMB 或 WebDAV 听 NAS 上的音乐，也可以连接飞牛音乐、Emby、Navidrome 和 Subsonic。Apple 原生版还支持 Jellyfin 和 Plex。</p>
+<p><strong>App Store 原生版</strong>支持 <strong>iPhone、iPad、Mac 和 Apple TV</strong>，iPhone 还支持 CarPlay。免费开源版覆盖 Android 手机和平板、Android TV、Android Automotive 车机、Windows、Linux 和 macOS。</p>
+<p><a class="lm-store" target="_blank" rel="noopener" href="https://apps.apple.com/cn/app/lynmusic/id6797922509">在 App Store 下载 LynMusic</a></p>
+<p>Apple 原生版免费下载，Premium 可一次性购买。<a href="#lm-downloads">查看全平台下载</a></p>
+<div class="lm-screens">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/5e/9b/2e5e9bf2-a5bc-9819-6367-aa3e9d7a818d/Screenshot_iPhone_18_Pro_Max_2026-11-24_at_20.21.14.png/320x480bb.jpg" data-lazyload="false" loading="eager" decoding="async" width="221" height="480" alt="LynMusic 的 iPhone 曲库和歌曲列表">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/d7/e7/d1d7e7f6-997d-f165-80b9-ba1dc84fe603/Screenshot_iPhone_18_Pro_Max_2026-10-19_at_21.26.35.png/320x480bb.jpg" data-lazyload="false" loading="lazy" decoding="async" width="221" height="480" alt="iPhone 上的专辑封面和播放控制">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/a6/15/22a61582-2cda-cd0d-7bdf-a605300aaa66/Screenshot_iPhone_18_Pro_Max_2026-10-19_at_21.26.52.png/320x480bb.jpg" data-lazyload="false" loading="lazy" decoding="async" width="221" height="480" alt="逐行歌词与字号、颜色和时间偏移设置">
+</div>
+
+<section id="lm-sources">
+
+<h2 id="从本地文件、NAS-和音乐服务器播放音乐"><a href="#从本地文件、NAS-和音乐服务器播放音乐" class="headerlink" title="从本地文件、NAS 和音乐服务器播放音乐"></a>从本地文件、NAS 和音乐服务器播放音乐</h2><p>电脑里存着专辑，NAS 上收藏了现场录音？把它们添加到 LynMusic，就能在同一个播放器里找歌。在 iPhone、iPad 和 Mac 上，打开「喜欢」可以按来源筛选，出门前还能只看已下载的歌曲。</p>
+<div class="lm-grid">
+<section>
+
+<h3 id="本地音乐播放与-Wi-Fi-传歌"><a href="#本地音乐播放与-Wi-Fi-传歌" class="headerlink" title="本地音乐播放与 Wi-Fi 传歌"></a>本地音乐播放与 Wi-Fi 传歌</h3><p>在 iPhone、iPad 或 Mac 上选择存放音乐的文件夹，就能按歌曲、专辑和歌手浏览。想把电脑里的几张专辑传到手机或平板？让两台设备接入同一局域网，打开 LynMusic 的 Wi-Fi 传歌，用电脑浏览器访问应用显示的地址即可上传。</p>
+</section>
+<section>
+
+<h3 id="通过-SMB（Samba）播放-NAS-音乐"><a href="#通过-SMB（Samba）播放-NAS-音乐" class="headerlink" title="通过 SMB（Samba）播放 NAS 音乐"></a>通过 SMB（Samba）播放 NAS 音乐</h3><p>如果 NAS、Windows 电脑或 Mac 已经共享了音乐目录，选择 SMB，填入主机地址和访问凭据，再勾选要扫描的文件夹。只要设备能访问共享目录，就可以直接听歌，无需另装音乐服务器。</p>
+</section>
+<section>
+
+<h3 id="在-iPhone-上用-WebDAV-听歌"><a href="#在-iPhone-上用-WebDAV-听歌" class="headerlink" title="在 iPhone 上用 WebDAV 听歌"></a>在 iPhone 上用 WebDAV 听歌</h3><p>存储服务提供 WebDAV 地址时，填入服务地址和账号，选中音乐目录即可。比如你只想听收藏的现场录音，可以只扫描演唱会文件夹，把其余资料留在原处。</p>
+</section>
+<section>
+
+<h3 id="飞牛音乐（fnOS）第三方客户端"><a href="#飞牛音乐（fnOS）第三方客户端" class="headerlink" title="飞牛音乐（fnOS）第三方客户端"></a>飞牛音乐（fnOS）第三方客户端</h3><p>已经用飞牛 fnOS 整理好音乐？可以直接连接飞牛音乐服务，沿用现有的曲库。除了填写服务器地址，已配置 FN Connect 的用户还可以通过 FN ID 连接。</p>
+</section>
+<section>
+
+<h3 id="Emby-音乐客户端"><a href="#Emby-音乐客户端" class="headerlink" title="Emby 音乐客户端"></a>Emby 音乐客户端</h3><p>如果音乐和影片放在同一台 Emby 服务器上，登录后就能在 LynMusic 里按歌手和专辑浏览音乐库，挑选歌曲加入播放队列。</p>
+</section>
+<section>
+
+<h3 id="在-Apple-TV-上播放-Jellyfin-音乐"><a href="#在-Apple-TV-上播放-Jellyfin-音乐" class="headerlink" title="在 Apple TV 上播放 Jellyfin 音乐"></a>在 Apple TV 上播放 Jellyfin 音乐</h3><p>连接 Jellyfin 10.10 或更高版本，直接浏览服务器上的音乐收藏。想在客厅听整张专辑，可以在 Apple TV 上添加同一个 Jellyfin 服务器，用遥控器选歌。</p>
+</section>
+<section>
+
+<h3 id="Plex-音乐客户端与电视扫码登录"><a href="#Plex-音乐客户端与电视扫码登录" class="headerlink" title="Plex 音乐客户端与电视扫码登录"></a>Plex 音乐客户端与电视扫码登录</h3><p>登录 Plex 账号，选择 Plex Media Server 上的音乐库，就能在 LynMusic 里按歌手和专辑找歌。在 Apple TV 上添加 Plex 时，用手机扫描电视上的二维码即可登录。</p>
+</section>
+<section>
+
+<h3 id="Navidrome-客户端的在线模式"><a href="#Navidrome-客户端的在线模式" class="headerlink" title="Navidrome 客户端的在线模式"></a>Navidrome 客户端的在线模式</h3><p>添加 Navidrome 服务器后，可以选择在设备上建立曲目索引。面对几万首歌的大曲库，也可以使用在线模式，浏览时按需加载列表，减少首次扫描的等待。</p>
+</section>
+<section>
+
+<h3 id="兼容-Subsonic-的音乐播放器"><a href="#兼容-Subsonic-的音乐播放器" class="headerlink" title="兼容 Subsonic 的音乐播放器"></a>兼容 Subsonic 的音乐播放器</h3><p>使用 Airsonic、Gonic 或其他兼容 Subsonic API 的音乐服务时，选择 Subsonic 来源。根据服务器支持的方式，使用账号密码或 API 密钥连接。</p>
+</section>
+</div>
+
+<section id="lm-compatibility">
+
+<h3 id="不同版本的-LynMusic-支持哪些音乐来源？"><a href="#不同版本的-LynMusic-支持哪些音乐来源？" class="headerlink" title="不同版本的 LynMusic 支持哪些音乐来源？"></a>不同版本的 LynMusic 支持哪些音乐来源？</h3><table>
+<thead>
+<tr>
+<th>音乐来源</th>
+<th>Apple 原生版</th>
+<th>免费开源版</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>本地文件夹</td>
+<td>iPhone、iPad、Mac</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>SMB（Samba）</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>WebDAV</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>飞牛音乐（fnOS）</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>Emby</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>Navidrome</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>Subsonic</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>Jellyfin</td>
+<td>10.10 及以上</td>
+<td>不支持</td>
+</tr>
+<tr>
+<td>Plex</td>
+<td>支持</td>
+<td>不支持</td>
+</tr>
+</tbody></table>
+<p>Apple TV 通过网络共享或音乐服务器播放音乐。</p>
+</section>
+</section>
+
+<section id="lm-devices">
+
+<h2 id="在-Apple-设备上听歌"><a href="#在-Apple-设备上听歌" class="headerlink" title="在 Apple 设备上听歌"></a>在 Apple 设备上听歌</h2><div class="lm-grid">
+<section>
+
+<h3 id="iPhone-和-CarPlay"><a href="#iPhone-和-CarPlay" class="headerlink" title="iPhone 和 CarPlay"></a>iPhone 和 CarPlay</h3><p>在家用 Wi-Fi 听原始音质，出门后给蜂窝网络单独设置播放音质。也可以提前下载喜欢的专辑，没信号时照样听。连接 CarPlay 后，按歌手、专辑或来源浏览，也能直接打开已下载歌曲。</p>
+</section>
+<section>
+
+<h3 id="iPad"><a href="#iPad" class="headerlink" title="iPad"></a>iPad</h3><p>在大屏上翻看专辑封面。遇到多碟套装，可以按碟查看曲目和音质标识。选中几首歌，一次加入歌单，或者一起下载到 iPad。</p>
+</section>
+<section>
+
+<h3 id="Mac-桌面歌词与菜单栏控制"><a href="#Mac-桌面歌词与菜单栏控制" class="headerlink" title="Mac 桌面歌词与菜单栏控制"></a>Mac 桌面歌词与菜单栏控制</h3><p>让歌词悬浮在桌面上，从菜单栏暂停或切歌，工作时不用反复切换窗口。遇到本地歌曲的专辑名写错、封面缺失，也可以直接编辑标签和封面。</p>
+</section>
+<section>
+
+<h3 id="用-Apple-TV-播放-NAS-音乐"><a href="#用-Apple-TV-播放-NAS-音乐" class="headerlink" title="用 Apple TV 播放 NAS 音乐"></a>用 Apple TV 播放 NAS 音乐</h3><p>用遥控器浏览 NAS 和音乐服务器里的专辑，在电视上全屏显示封面和歌词。把 LynMusic 放到主屏幕顶行，还能从顶部推荐区域发现想听的音乐。</p>
+</section>
+</div>
+</section>
+
+<section id="lm-audio">
+
+<h2 id="在-Apple-设备上听无损音乐"><a href="#在-Apple-设备上听无损音乐" class="headerlink" title="在 Apple 设备上听无损音乐"></a>在 Apple 设备上听无损音乐</h2><h3 id="FLAC、ALAC-与-CUE-分轨"><a href="#FLAC、ALAC-与-CUE-分轨" class="headerlink" title="FLAC、ALAC 与 CUE 分轨"></a>FLAC、ALAC 与 CUE 分轨</h3><p>LynMusic 可以播放 FLAC、ALAC 等无损音频。整张专辑只有一个音频文件？把配套的 CUE 文件和音频放在同一目录，扫描本地文件夹、SMB 或 WebDAV 共享目录后，就能按曲目选歌。</p>
+<h3 id="原始音质与服务器转码"><a href="#原始音质与服务器转码" class="headerlink" title="原始音质与服务器转码"></a>原始音质与服务器转码</h3><p>在家听无损专辑时，可以选择原始音质。如果音乐服务器支持转码，你可以在 iPhone 或 iPad 上为蜂窝网络单独设置较低的码率，出门听歌更省流量。</p>
+<h3 id="AirPlay、睡眠定时与锁屏歌词"><a href="#AirPlay、睡眠定时与锁屏歌词" class="headerlink" title="AirPlay、睡眠定时与锁屏歌词"></a>AirPlay、睡眠定时与锁屏歌词</h3><p>在 iPhone、iPad 或 Mac 上，用 AirPlay 把音乐传到兼容的音箱。睡前可以设置睡眠定时，让播放自动停止。开启 <strong>Premium</strong> 后，还能在 iPhone 和 iPad 的锁屏上看到正在唱的那句歌词。</p>
+<h3 id="无缝播放与均衡器"><a href="#无缝播放与均衡器" class="headerlink" title="无缝播放与均衡器"></a>无缝播放与均衡器</h3><p>听现场专辑时，开启 <strong>Premium 无缝播放</strong>，让掌声自然延续到下一首。iPhone、iPad 和 Mac 上的 Premium 还提供均衡器，可以按耳机或音箱的听感调整低音和高音。</p>
+</section>
+
+<section id="听到喜欢的那一句">
+
+<h2 id="同步歌词、逐字高亮与歌词分享"><a href="#同步歌词、逐字高亮与歌词分享" class="headerlink" title="同步歌词、逐字高亮与歌词分享"></a>同步歌词、逐字高亮与歌词分享</h2><p>LynMusic 可以读取歌曲内嵌歌词和同名 LRC 文件，也支持在线搜索歌词。选中一句歌词，就能跳回那一段重听。歌词文件含有对应时间和文本信息时，还能看到逐字高亮、翻译和罗马音。</p>
+<p>想和朋友分享其中几句？在 iPhone、iPad 或 Mac 上使用 Premium，可以导入喜欢的歌词字体，把选中的歌词做成图片分享。</p>
+</section>
+
+<section id="lm-faq">
+
+<h2 id="常见问题"><a href="#常见问题" class="headerlink" title="常见问题"></a>常见问题</h2><h3 id="没有-NAS-或音乐服务器，也能用吗？"><a href="#没有-NAS-或音乐服务器，也能用吗？" class="headerlink" title="没有 NAS 或音乐服务器，也能用吗？"></a>没有 NAS 或音乐服务器，也能用吗？</h3><p>可以。在 iPhone、iPad 或 Mac 上导入本地文件夹即可。Apple TV 通过网络共享或音乐服务器播放。LynMusic 本身不提供在线曲库，请使用自己收藏或有权访问的音乐。</p>
+<h3 id="LynMusic-可以同时连接多个音乐服务器吗？"><a href="#LynMusic-可以同时连接多个音乐服务器吗？" class="headerlink" title="LynMusic 可以同时连接多个音乐服务器吗？"></a>LynMusic 可以同时连接多个音乐服务器吗？</h3><p>可以。比如在 Apple 原生版里分别添加 Navidrome 和 Plex，就能在同一个播放器里听 Navidrome 上的歌单和 Plex 里的专辑。音乐文件可以留在各自的服务器上。</p>
+<h3 id="从其他播放器换到-LynMusic，需要重新整理-NAS-曲库吗？"><a href="#从其他播放器换到-LynMusic，需要重新整理-NAS-曲库吗？" class="headerlink" title="从其他播放器换到 LynMusic，需要重新整理 NAS 曲库吗？"></a>从其他播放器换到 LynMusic，需要重新整理 NAS 曲库吗？</h3><p>通常不用。音乐文件可以留在原来的目录里。如果 NAS 已开启 SMB 或 WebDAV，在 LynMusic 中选中原有的音乐文件夹并扫描即可。如果你已经用音乐服务器整理好曲库，直接连接该服务就能浏览，无需再扫描共享文件夹。</p>
+<h3 id="Navidrome、Emby-或-Jellyfin-里已有的歌单和收藏能保留吗？"><a href="#Navidrome、Emby-或-Jellyfin-里已有的歌单和收藏能保留吗？" class="headerlink" title="Navidrome、Emby 或 Jellyfin 里已有的歌单和收藏能保留吗？"></a>Navidrome、Emby 或 Jellyfin 里已有的歌单和收藏能保留吗？</h3><p>在各台设备上用同一账号连接原来的服务器。保存在服务器上的歌单和收藏能否同步到 LynMusic，取决于服务支持和账号权限。只保存在原播放器里的歌单不会随音乐文件自动迁移。需要离线听歌时，请在相应设备上单独下载。</p>
+<h3 id="已经扫描了-NAS，为什么断网后听不了？"><a href="#已经扫描了-NAS，为什么断网后听不了？" class="headerlink" title="已经扫描了 NAS，为什么断网后听不了？"></a>已经扫描了 NAS，为什么断网后听不了？</h3><p>扫描会把歌名、歌手和专辑等信息存到本机。出门前，请在 iPhone、iPad 或 Mac 上下载需要的歌曲，并在下载列表确认完成。</p>
+<h3 id="下载-LynMusic-需要付费吗？"><a href="#下载-LynMusic-需要付费吗？" class="headerlink" title="下载 LynMusic 需要付费吗？"></a>下载 LynMusic 需要付费吗？</h3><p>所有版本都可以免费下载。</p>
+<ul>
+<li><strong>Apple 原生版</strong>在 iPhone、iPad、Mac 和 Apple TV 上提供免费功能。你可以一次性购买 Premium，解锁无缝播放、播放缓存和更多播放器外观。iPhone、iPad 和 Mac 上的 Premium 还包含均衡器。具体权益和价格请查看应用内购买页。</li>
+<li><strong>免费开源版</strong>适用于 Android 手机和平板、Android TV、Android Automotive 车机，以及 Windows、Linux 和 macOS 桌面设备，无需购买会员。你可以在 <a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">GitHub</a> 下载安装包、查看源码或参与贡献。项目采用 GPL-3.0-or-later 许可证。</li>
 </ul>
-<p><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">查看源码和使用说明</a></p>
-<p><a href="/lynmusic/privacy.html">隐私政策</a></p>
+<h3 id="Mac-上应该下载-App-Store-版还是-GitHub-版？"><a href="#Mac-上应该下载-App-Store-版还是-GitHub-版？" class="headerlink" title="Mac 上应该下载 App Store 版还是 GitHub 版？"></a>Mac 上应该下载 App Store 版还是 GitHub 版？</h3><p>如果你用 Plex 或 Jellyfin，或想在桌面上看悬浮歌词、从菜单栏切歌，推荐 <strong>App Store 原生版</strong>。它可以免费下载，Premium 可一次性购买。</p>
+<p>如果你想使用免费开源的桌面播放器，可以选 <strong>GitHub 版</strong>。它使用 VLC 播放音乐，支持本地文件、SMB、WebDAV 和 Navidrome 等来源，目前无法直连 Plex 或 Jellyfin。</p>
+<h3 id="LynMusic-需要订阅吗？"><a href="#LynMusic-需要订阅吗？" class="headerlink" title="LynMusic 需要订阅吗？"></a>LynMusic 需要订阅吗？</h3><p>不需要。Apple 原生版的 Premium 可以一次性买断，不会自动续费。免费开源版无需购买会员。</p>
+<h3 id="LynMusic-Premium-可以免费试用吗？"><a href="#LynMusic-Premium-可以免费试用吗？" class="headerlink" title="LynMusic Premium 可以免费试用吗？"></a>LynMusic Premium 可以免费试用吗？</h3><p>可以。符合条件的 Apple 账户可领取 7 天免费体验，所有 Apple 设备共用一次试用机会。试用从领取时开始，到期不会自动扣费。</p>
+<h3 id="在-iPhone-上购买-Premium-后，Mac-和-Apple-TV-也能用吗？"><a href="#在-iPhone-上购买-Premium-后，Mac-和-Apple-TV-也能用吗？" class="headerlink" title="在 iPhone 上购买 Premium 后，Mac 和 Apple TV 也能用吗？"></a>在 iPhone 上购买 Premium 后，Mac 和 Apple TV 也能用吗？</h3><p>取决于购买的版本。<strong>全平台永久版</strong>覆盖 iPhone、iPad、Mac 和 Apple TV。<strong>iPhone／iPad 永久版</strong>只覆盖 iPhone 和 iPad，<strong>Mac 永久版</strong>只覆盖 Mac。要在 Apple TV 上解锁 Premium，请选择全平台永久版。</p>
+<h3 id="用音流或极音乐听歌，什么情况下值得试试-LynMusic？"><a href="#用音流或极音乐听歌，什么情况下值得试试-LynMusic？" class="headerlink" title="用音流或极音乐听歌，什么情况下值得试试 LynMusic？"></a>用音流或极音乐听歌，什么情况下值得试试 LynMusic？</h3><p>如果你用音流（Stream Music）连接音乐服务器，或用极音乐播放极空间 NAS 上的收藏，可以先看自己常用的音乐来源和设备。比如，你想在同一个播放器里听服务器上的歌单和电脑里的本地专辑，就可以在 Mac 上连接已有服务，再导入本地文件夹。</p>
+<p>如果你常在不同设备上听歌，也可以试试 iPhone 上的离线下载、Mac 桌面悬浮歌词和 Apple TV 遥控器选歌。</p>
+<h3 id="在-iPhone、Mac-和-Apple-TV-上，LynMusic-可以替代-Plexamp-或-Finamp-吗？"><a href="#在-iPhone、Mac-和-Apple-TV-上，LynMusic-可以替代-Plexamp-或-Finamp-吗？" class="headerlink" title="在 iPhone、Mac 和 Apple TV 上，LynMusic 可以替代 Plexamp 或 Finamp 吗？"></a>在 iPhone、Mac 和 Apple TV 上，LynMusic 可以替代 Plexamp 或 Finamp 吗？</h3><p>可以。如果你用 Plexamp 听 Plex 里的音乐，或用 Finamp 访问 Jellyfin 曲库，可以在 LynMusic 的 Apple 原生版中连接现有服务器，无需搬动音乐文件。Jellyfin 需要 10.10 或更高版本。</p>
+<p>如果还有一些专辑只放在 NAS 的共享目录里，也可以通过 SMB 或 WebDAV 添加这些文件夹。GitHub 上的开源版目前不支持直接连接 Plex 或 Jellyfin。</p>
+<h3 id="Android-上有免费开源的-Symfonium-替代品吗？"><a href="#Android-上有免费开源的-Symfonium-替代品吗？" class="headerlink" title="Android 上有免费开源的 Symfonium 替代品吗？"></a>Android 上有免费开源的 Symfonium 替代品吗？</h3><p>如果你主要用 Symfonium 播放本地文件、NAS 共享目录或 Navidrome 曲库，可以试试 LynMusic 的 Android 版。Symfonium 提供免费试用，试用后可一次性购买。LynMusic 的 Android 版免费开源，无需购买会员。</p>
+<p>如果你用的是 Plex 或 Jellyfin，Android 版目前无法直连这两项服务。若 NAS 也通过 SMB 共享了原始音乐文件，可以改用共享目录播放。</p>
+</section>
+
+<section id="lm-downloads">
+
+<h2 id="全平台下载"><a href="#全平台下载" class="headerlink" title="全平台下载"></a>全平台下载</h2><table>
+<thead>
+<tr>
+<th>设备</th>
+<th>下载入口与安装包</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>iPhone、iPad、Mac 原生版、Apple TV</td>
+<td><a class="lm-store" target="_blank" rel="noopener" href="https://apps.apple.com/cn/app/lynmusic/id6797922509">App Store</a></td>
+</tr>
+<tr>
+<td>Android 手机和平板</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">手机版 APK</a>，选不带 TV 或 Car 的 universal 包</td>
+</tr>
+<tr>
+<td>Android TV</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">电视版 APK</a>，文件名含 LynMusic-TV</td>
+</tr>
+<tr>
+<td>Android Automotive 车机</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">车机版 APK</a>，文件名含 LynMusic-Car</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Windows 安装包</a>（MSI）</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">Debian 系安装包</a>（amd64.deb）</td>
+</tr>
+<tr>
+<td>macOS 跨平台桌面版</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic/releases/latest">DMG 或 PKG</a>，Apple 芯片选 arm64，Intel 选 x64</td>
+</tr>
+</tbody></table>
+<p>在 GitHub 发布页展开 <strong>Assets</strong> 选择安装包。Mac 用户想用桌面悬浮歌词和菜单栏控制，请下载 App Store 原生版。GitHub 桌面版使用 VLC 播放音乐。</p>
+</section>
+
+<p><a href="/lynmusic/privacy.html">Apple 版隐私政策</a> · <a href="/lynmusic/user-agreement.html">Apple 版用户协议</a> · <a target="_blank" rel="noopener" href="https://github.com/wesley666/LynMusic">GitHub 项目与使用说明</a></p>
 </div>
 
 
